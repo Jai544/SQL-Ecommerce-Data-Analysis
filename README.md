@@ -24,3 +24,8 @@ Analyze an e-commerce dataset using SQL to generate business insights.
 - Window Functions
 - Subqueries
 - CASE statements
+
+
+Author: Jai Dev
+Role: Data Analyst
+Tools Used: SQL (MySQL Workbench)
